@@ -65,7 +65,9 @@ module parallel_lfsr #(
     endfunction
 
     reg  [WIDTH-1:0] word_q [0:WORDS-1];   // registered output words
+    /* verilator lint_off UNOPTFLAT */   // a chain through an array, not a loop
     wire [WIDTH-1:0] chain  [0:WORDS-1];   // next value of each word
+    /* verilator lint_on UNOPTFLAT */
 
     // The last word of this cycle is the base state for the next cycle.
     // On load, word 0 becomes the seed itself and the rest follow from it.
@@ -94,6 +96,7 @@ module parallel_lfsr #(
 
     // After reset, word k holds SEED advanced k steps: the same state that a
     // load of SEED produces.
+    /* verilator lint_off BLKSEQ */
     function [WIDTH-1:0] reset_word;
         input integer idx;
         integer i;
@@ -105,6 +108,7 @@ module parallel_lfsr #(
             reset_word = s;
         end
     endfunction
+    /* verilator lint_on BLKSEQ */
 
 endmodule
 
