@@ -162,21 +162,21 @@ the scripts in [`ppa/`](ppa/) on the CMC Microsystems VCAD cloud.
 <!-- PPA-TABLE:BEGIN -->
 | Config | Parameters | Vivado LUT | Vivado FF | Vivado Fmax (MHz) | Agilex 3 ALM | Agilex 3 FF | Agilex 3 Fmax (MHz) | ASAP7 area (µm²) | ASAP7 Fmax (MHz) | ASAP7 power (µW) |
 |---|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| `w8_m1` | WIDTH=8, WORDS=1, TAPS=8'hB8, SEED=8'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w8_m4` | WIDTH=8, WORDS=4, TAPS=8'hB8, SEED=8'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w8_m16` | WIDTH=8, WORDS=16, TAPS=8'hB8, SEED=8'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w8_m64` | WIDTH=8, WORDS=64, TAPS=8'hB8, SEED=8'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w16_m1` | WIDTH=16, WORDS=1, TAPS=16'hD008, SEED=16'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w16_m4` | WIDTH=16, WORDS=4, TAPS=16'hD008, SEED=16'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w16_m16` | WIDTH=16, WORDS=16, TAPS=16'hD008, SEED=16'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w16_m64` | WIDTH=16, WORDS=64, TAPS=16'hD008, SEED=16'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w32_m1` | WIDTH=32, WORDS=1, TAPS=32'h80200003, SEED=32'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w32_m4` | WIDTH=32, WORDS=4, TAPS=32'h80200003, SEED=32'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w32_m16` | WIDTH=32, WORDS=16, TAPS=32'h80200003, SEED=32'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
-| `w32_m64` | WIDTH=32, WORDS=64, TAPS=32'h80200003, SEED=32'h1 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a | n/a |
+| `w8_m1` | WIDTH=8, WORDS=1, TAPS=8'hB8, SEED=8'h1 | 6 | 8 | 930 | 16 | 8 | 293 | 5.2 | 4,501 | 52.2 |
+| `w8_m4` | WIDTH=8, WORDS=4, TAPS=8'hB8, SEED=8'h1 | 12 | 11 | 930 | 36 | 32 | 279 | 8.0 | 4,160 | 80.6 |
+| `w8_m16` | WIDTH=8, WORDS=16, TAPS=8'hB8, SEED=8'h1 | 28 | 23 | 930 | 125 | 130 | 269 | 19.0 | 4,003 | 195.4 |
+| `w8_m64` | WIDTH=8, WORDS=64, TAPS=8'hB8, SEED=8'h1 | 84 | 71 | 930 | 471 | 515 | 211 | 56.1 | 4,000 | 635.9 |
+| `w16_m1` | WIDTH=16, WORDS=1, TAPS=16'hD008, SEED=16'h1 | 10 | 16 | 930 | 28 | 16 | 278 | 10.0 | 4,269 | 102.3 |
+| `w16_m4` | WIDTH=16, WORDS=4, TAPS=16'hD008, SEED=16'h1 | 14 | 19 | 930 | 65 | 64 | 285 | 13.1 | 4,096 | 133.1 |
+| `w16_m16` | WIDTH=16, WORDS=16, TAPS=16'hD008, SEED=16'h1 | 30 | 31 | 826 | 236 | 258 | 274 | 31.5 | 3,958 | 312.0 |
+| `w16_m64` | WIDTH=16, WORDS=64, TAPS=16'hD008, SEED=16'h1 | 106 | 79 | 718 | 948 | 1,025 | 216 | 85.8 | 3,514 | 995.4 |
+| `w32_m1` | WIDTH=32, WORDS=1, TAPS=32'h80200003, SEED=32'h1 | 18 | 32 | 930 | 52 | 32 | 281 | 19.7 | 4,349 | 201.5 |
+| `w32_m4` | WIDTH=32, WORDS=4, TAPS=32'h80200003, SEED=32'h1 | 21 | 35 | 930 | 127 | 128 | 279 | 23.3 | 4,038 | 242.5 |
+| `w32_m16` | WIDTH=32, WORDS=16, TAPS=32'h80200003, SEED=32'h1 | 46 | 47 | 716 | 458 | 515 | 273 | 45.9 | 3,904 | 483.9 |
+| `w32_m64` | WIDTH=32, WORDS=64, TAPS=32'h80200003, SEED=32'h1 | 169 | 95 | 705 | 1,880 | 2,056 | 218 | 129.7 | 3,192 | 1,565.0 |
 
-- **Vivado**: Vivado, part `xczu7ev-ffvc1156-2-e`, out-of-context, placed and routed. Fmax = 1 / (clock period − WNS), capped by the clock pulse-width limit.
-- **Agilex 3**: Quartus Prime Pro, part `Agilex 3`, all ports except the clock as virtual pins, restricted Fmax from the timing analyzer.
+- **Vivado**: Vivado 2025.2, part `xczu7ev-ffvc1156-2-e`, out-of-context, placed and routed. Fmax = 1 / (clock period − WNS), capped by the clock pulse-width limit.
+- **Agilex 3**: Quartus Pro 26.1.0 Build 110, part `A3CU135BB23CE6S`, all ports except the clock as virtual pins, restricted Fmax from the timing analyzer.
 - **ASAP7**: Design Compiler `compile_ultra`, ASAP7 7.5T RVT TT 0.7V 25C predictive 7 nm library. Synthesis only (no placement or wires), so the Fmax is optimistic. Power uses the tool's default switching activity, so treat it as a relative figure.
 - n/a means the run is missing or failed. Raw reports stay on the VM; the CSV files are in [`ppa/results/`](ppa/results/).
 <!-- PPA-TABLE:END -->
