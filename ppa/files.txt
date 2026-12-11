@@ -1,0 +1,1 @@
+rtl/parallel_lfsr.v
